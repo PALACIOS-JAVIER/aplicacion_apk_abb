@@ -1,0 +1,8 @@
+node_modules
+java_path_real.txt
+*.keystore
+local.properties
+.gradle/
+build/
+.DS_Store
+*.log
